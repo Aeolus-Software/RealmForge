@@ -2,21 +2,20 @@
 name: Team Meeting
 about: Create an agenda for team meetings and track details.
 title: Team Meeting - Date
-labels: ''
-assignees: ''
+labels: group meeting minutes
+assignees: AH-Huynh942, Andreas-Sideris, chris-ludwig, humnasaeed, johnso9
+type: Task
 
 ---
 
 **Date and Time**
 
-**Attendance**
-
-- [ ] team member1
-- [ ] team member2
-- [ ] team member3
-- [ ] team member4
-- [ ] team member5
-
 **Agenda**
 
--
+
+**Attendance**
+- [ ] Andy
+- [ ] Andreas
+- [ ] Christopher
+- [ ] Humna
+- [ ] Owen
