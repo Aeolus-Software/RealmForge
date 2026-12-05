@@ -33,7 +33,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git docs/SRS/Requirements.md
+          git add docs/SRS/Requirements.md
 
           git diff --staged --quiet || git commit -m "Updating Online SRS Requirements"
 
