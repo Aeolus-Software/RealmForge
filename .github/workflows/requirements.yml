@@ -16,6 +16,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Install Pandoc
+        run: sudo apt-get update && sudo apt-get install -y pandoc
+
+
+
       - name: Create markdown file
         run: |
           echo "# SRS Requirements" > docs/SRS/Requirements.md
@@ -34,8 +39,10 @@ jobs:
           echo "" >> docs/SRS/Requirements.md
 
           echo "# Contents" >> docs/SRS/Requirements.md
-          cat docs/SRS/SectionS2.text >> docs/SRS/Requirements.md
 
+      - name: Convert Contents
+        run: |
+          pandoc docs/SRS/SectionS2.text -f latex -t markdown -o docs/SRS.md 
 
       - name: Commit and push markdown file
         run: |

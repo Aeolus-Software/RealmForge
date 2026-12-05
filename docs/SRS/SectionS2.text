@@ -1,3 +1,34 @@
+\newcommand{\requirement}[6]{%
+	\par\noindent
+	\begingroup
+	
+	% Increment the appropriate counter
+	\refstepcounter{#1}\label{#6}%
+	\edef\reqid{\csname the#1\endcsname}%
+	
+	
+	% Adjustable formatting
+	\def\reqindent{2.3cm}
+	\setlength{\parindent}{0pt}
+	
+	% Requirement ID and description
+	\noindent
+	\makebox[0pt][l]{\textbf{\reqid:}}%
+	\hspace*{\reqindent}%
+	\parbox[t]{\dimexpr\linewidth-\reqindent\relax}{%
+		\parindent=0pt #2%
+	}%
+	\par\vspace{8pt}
+	
+	% Indented fields
+	\leftskip=\reqindent
+	\noindent\textbf{Rationale:} #3\par\vspace{5pt}
+	\noindent\textbf{Fit Criterion:} #4\par\vspace{5pt}
+	\noindent\textbf{Traceability:} #5\par
+	
+	\endgroup
+	\vspace{0.8em}
+}
 %\requirement{Tag/ID} <-- SFR, SNFR, ENV
 %{Description} <-- This game must have a exploding monkey
 %{Rationale} <-- Exploding monkeys are cool
