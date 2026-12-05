@@ -23,7 +23,7 @@ jobs:
           echo "## Functional Requirements" >> docs/SRS/Requirements.md
           echo "" >> docs/SRS/Requirements.md
           echo '```tex' >> docs/SRS.md
-          cat docs/SRS/SectionS2.tex >> docs/SRS.md
+          cat docs/SRS/SectionS2.text >> docs/SRS.md
           echo '```' >> docs/SRS.md
           echo "## Nonfunctional Requirements" >> docs/SRS/Requirements.md
 
