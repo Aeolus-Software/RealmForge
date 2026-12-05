@@ -20,9 +20,12 @@ jobs:
         run: |
           echo "# SRS Requirements" > docs/SRS/Requirements.md
           echo "" >> docs/SRS/Requirements.md
-          echo "# Functional Requirements" >> docs/SRS/Requirements.md
+          echo "## Functional Requirements" >> docs/SRS/Requirements.md
           echo "" >> docs/SRS/Requirements.md
-          echo "# Nonfunctional Requirements" >> docs/SRS/Requirements.md
+          echo '```tex' >> docs/SRS.md
+          cat docs/SRS/SectionS2.tex >> docs/SRS.md
+          echo '```' >> docs/SRS.md
+          echo "## Nonfunctional Requirements" >> docs/SRS/Requirements.md
 
 
       - name: Commit and push markdown file
@@ -32,6 +35,6 @@ jobs:
 
           git docs/SRS/Requirements.md
 
-          git diff --staged --quiet || git commit -m "Testing markdown markup"
+          git diff --staged --quiet || git commit -m "Updating Online SRS Requirements"
 
           git push
