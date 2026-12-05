@@ -1,5 +1,5 @@
 # SRS Requirements
 
-# Functional Requirements
+## Functional Requirements
 
-# Nonfunctional Requirements
+## Nonfunctional Requirements
