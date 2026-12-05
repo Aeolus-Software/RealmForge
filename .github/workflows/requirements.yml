@@ -20,11 +20,19 @@ jobs:
         run: |
           echo "# SRS Requirements" > docs/SRS/Requirements.md
           echo "" >> docs/SRS/Requirements.md
+
+          echo "## Environmental Requirements" >> docs/SRS/Requirements.md
+          echo "" >> docs/SRS/Requirements.md
+
           echo "## Functional Requirements" >> docs/SRS/Requirements.md
           echo "" >> docs/SRS/Requirements.md
-          # echo '```tex' >> docs/SRS.md
-          # echo '```' >> docs/SRS.md
+
           echo "## Nonfunctional Requirements" >> docs/SRS/Requirements.md
+          echo "" >> docs/SRS/Requirements.md
+
+          echo "## Safety Requirements" >> docs/SRS/Requirements.md
+          echo "" >> docs/SRS/Requirements.md
+          
           cat docs/SRS/SectionS2.text >> docs/SRS.md
 
 
