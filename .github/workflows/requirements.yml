@@ -18,9 +18,12 @@ jobs:
 
       - name: Create markdown file
         run: |
-          echo "# Auto Generate File" > test.md
-          echo "" >> test.md
-          echo "Generated on $(date)" >> test.md
+          echo "# SRS Requirements" > docs/SRS/Requirements.md
+          echo "" >> docs/SRS/Requirements.md
+          echo "# Functional Requirements" >> docs/SRS/Requirements.md
+          echo "" >> docs/SRS/Requirements.md
+          echo "# Nonfunctional Requirements" >> docs/SRS/Requirements.md
+
 
       - name: Commit and push markdown file
         run: |
