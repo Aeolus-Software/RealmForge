@@ -2,7 +2,8 @@ name: Generate SRS Markdown
 
 on:
     push:
-        - cicd-doc-updating-349
+        branches:
+            - cicd-doc-updating-349
 
 jobs:
     generate:
@@ -18,7 +19,7 @@ jobs:
         - name: Create markdown file
         run: |
             echo "# Auto Generate File" > test.md
-            echo "" >> output.md
+            echo "" >> test.md
             echo "Generate on $(date)" >> test.md
 
         - name: Commit and push markdown file
