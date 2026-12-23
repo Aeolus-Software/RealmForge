@@ -153,6 +153,9 @@
     "docs/Common.text",
     "docs/ReflectAndTrace/ReflectAndTrace.tex"
   ],
+  "docs/SRS/Requirements.md": [
+    "docs/SRS/Requirements.md"
+  ],
   "docs/SRS/SRS.tex": [
     "docs/SRS/AndysReflection.text",
     "docs/SRS/G7StakeholdersAndReqSources.text",
