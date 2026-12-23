@@ -4,12 +4,12 @@ on:
   workflow_dispatch:
 
 jobs:
-  check-naming:
+  naming-convention:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Validate snake_case
         shell: bash
@@ -21,7 +21,8 @@ jobs:
 
           pattern = re.compile(r"^[a-z][a-z0-9]*(?:_[a-z0-9]+)*$")
 
-          # Find src directories
+          ignored_extensions = {".import", ".uid"}
+
           src_dirs = [
               p for p in Path(".").rglob("src")
               if p.is_dir() and ".git" not in p.parts
@@ -29,7 +30,6 @@ jobs:
 
           if not src_dirs:
               print("ERROR: No src/ directory found!")
-              print("Current directory:", Path.cwd())
               sys.exit(1)
 
           invalid = []
@@ -39,14 +39,24 @@ jobs:
               print(f"\nScanning: {src}")
 
               for path in src.rglob("*"):
-                  if not path.is_file() and not path.is_dir():
+                  # Ignore hidden files and folders
+                  if any(part.startswith(".") for part in path.parts):
+                      continue
+
+                  if path.is_file():
+                      # Ignore Godot metadata
+                      if path.suffix.lower() in ignored_extensions:
+                          continue
+
+                      name = path.stem
+
+                  elif path.is_dir():
+                      name = path.name
+
+                  else:
                       continue
 
                   checked += 1
-
-                  # Ignore extension for files
-                  name = path.stem if path.is_file() else path.name
-
                   print(f"Checking: {path}")
 
                   if not pattern.fullmatch(name):
