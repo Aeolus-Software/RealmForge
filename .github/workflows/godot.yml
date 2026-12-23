@@ -1,0 +1,29 @@
+name: Godot Naming Convention
+
+on:
+  pull_request:
+  workflow_dispatch: 
+
+jobs:
+  check-naming:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate PascalCase
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os
+          import re
+          import sys
+
+          pattern = re.compile(r"^[A-Z][a-zA-Z0-9]*$")
+          extensions = {".gd", ".tscn"}
+          invalid = []
+
+          for root, dirs, files in os.walk("src"):
+              for name in files:
+                  base, ext = os.path.splitext(name)
