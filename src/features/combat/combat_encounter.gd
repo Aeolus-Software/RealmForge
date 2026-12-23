@@ -5,12 +5,13 @@ signal next_turn(player_turn: bool)
 signal enemy_targeted(health: int)
 signal player_targeted(health: int)
 
+const DEATH_SCREEN_SCENE = preload("res://features/combat/death_screen.tscn")
+const WIN_SCREEN_SCENE = preload("res://features/combat/win_screen.tscn")
+
 var ui_config = VariationConfigs.selected_combat_ui
 var ui_scene
 var ui_instance
 var encounter_done = false
-
-	
 
 @onready var player = $Player
 @onready var enemy = $Enemy
@@ -19,10 +20,10 @@ var encounter_done = false
 func _ready() -> void:
 	print("UI option ", ui_config, " Selected")
 	if ui_config == 0:
-		ui_scene = load("res://combat_feature/combat_screen.tscn")
+		ui_scene = load("res://features/combat/combat_screen.tscn")
 		ui_instance = ui_scene.instantiate()
 	else:
-		ui_scene = load("res://combat_feature/combat_action_wheel.tscn")
+		ui_scene = load("res://features/combat/combat_action_wheel.tscn")
 		ui_instance = ui_scene.instantiate()
 	add_child(ui_instance)
 	ui_instance.action_selected.connect(_on_action_selected)
@@ -58,15 +59,13 @@ func _on_enemy_action_selected(damage: int):
 func _on_defeat():
 	encounter_done = true
 	next_turn.emit(false)
-	var death_screen_scene = preload("res://combat_feature/death_screen.tscn")
-	var death_screen = death_screen_scene.instantiate()
+	var death_screen = DEATH_SCREEN_SCENE.instantiate()
 	add_child(death_screen)
 	
 func _on_victory():
 	encounter_done = true
 	next_turn.emit(false)
-	var win_screen_scene = preload("res://combat_feature/win_screen.tscn")
-	var win_screen = win_screen_scene.instantiate()
+	var win_screen = WIN_SCREEN_SCENE.instantiate()
 	add_child(win_screen)
 
 	

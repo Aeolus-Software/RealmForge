@@ -2,14 +2,14 @@ extends CanvasLayer
 
 signal action_selected(action)
 
+var wheel_open = false
+
 @onready var player_button = $WheelContainer/PlayerButton
 @onready var attack1_button = $WheelContainer/Attack1Button
 @onready var attack2_button = $WheelContainer/Attack2Button
 @onready var heal_button = $WheelContainer/HealButton
 @onready var block_button = $WheelContainer/BlockButton
 @onready var exit_button = $ExitButton
-
-var wheel_open = false
 
 
 func _ready():

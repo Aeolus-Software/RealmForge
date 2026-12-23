@@ -1,7 +1,8 @@
 extends VBoxContainer
 
-var _player_starting_health: int = VariationConfigs.player_starting_health
 signal player_starting_health_edited(health: int)
+
+var _player_starting_health: int = VariationConfigs.player_starting_health
 
 @onready var player_health_slider: HSlider = $PlayerHealthControlContainer/PlayerHealthSlider
 @onready var player_health_spinbox: SpinBox = $PlayerHealthControlContainer/PlayerHealthSpinbox

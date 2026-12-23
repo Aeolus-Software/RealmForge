@@ -1,12 +1,11 @@
 
 extends TextureProgressBar
 
+var health_tween: Tween
+
 # Reference to the parent entity
 @onready var entity: Health = get_parent()
-
 @onready var health_label: Label = $HealthLabel
-
-var health_tween: Tween
 
 
 func _ready() -> void:
