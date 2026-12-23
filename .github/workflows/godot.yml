@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  naming-convention:
+  check-file-and-folder-naming-convention:
     runs-on: ubuntu-latest
 
     steps:
@@ -72,3 +72,27 @@ jobs:
 
           print("\nAll files and folders follow snake_case!")
           PY
+  check-functions-classnames-naming-convention:
+    runs-on: ubuntu-latest
+ 
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+ 
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+ 
+      - name: Install GDLint
+        run: pip install gdtoolkit
+ 
+      - name: Run GDLint
+        shell: bash
+        run: |
+          if [ -d "src" ]; then
+            gdlint src/
+          else
+            echo "ERROR: src/ directory not found!"
+            exit 1
+          fi
