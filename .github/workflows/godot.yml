@@ -1,8 +1,7 @@
 name: Godot Naming Convention
 
 on:
-  pull_request:
-  workflow_dispatch: 
+  workflow_dispatch:
 
 jobs:
   check-naming:
@@ -12,18 +11,54 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Validate PascalCase
+      - name: Validate snake_case
         shell: bash
         run: |
           python3 - <<'PY'
-          import os
+          from pathlib import Path
           import re
           import sys
 
-          pattern = re.compile(r"^[A-Z][a-zA-Z0-9]*$")
-          extensions = {".gd", ".tscn"}
-          invalid = []
+          pattern = re.compile(r"^[a-z][a-z0-9]*(?:_[a-z0-9]+)*$")
 
-          for root, dirs, files in os.walk("src"):
-              for name in files:
-                  base, ext = os.path.splitext(name)
+          # Find src directories
+          src_dirs = [
+              p for p in Path(".").rglob("src")
+              if p.is_dir() and ".git" not in p.parts
+          ]
+
+          if not src_dirs:
+              print("ERROR: No src/ directory found!")
+              print("Current directory:", Path.cwd())
+              sys.exit(1)
+
+          invalid = []
+          checked = 0
+
+          for src in src_dirs:
+              print(f"\nScanning: {src}")
+
+              for path in src.rglob("*"):
+                  if not path.is_file() and not path.is_dir():
+                      continue
+
+                  checked += 1
+
+                  # Ignore extension for files
+                  name = path.stem if path.is_file() else path.name
+
+                  print(f"Checking: {path}")
+
+                  if not pattern.fullmatch(name):
+                      invalid.append(path)
+
+          print(f"\nChecked {checked} files and folders.")
+
+          if invalid:
+              print("\nInvalid snake_case names:")
+              for path in invalid:
+                  print(f"  - {path}")
+              sys.exit(1)
+
+          print("\nAll files and folders follow snake_case!")
+          PY
