@@ -24,33 +24,33 @@ jobs:
 
       - name: Create markdown file
         run: |
-          echo "# SRS Requirements" > pdf/SRS/Requirements.md
-          echo "" >> pdf/SRS/Requirements.md
+          echo "# SRS Requirements" > pdfs/SRS/Requirements.md
+          echo "" >> pdfs/SRS/Requirements.md
 
-          echo "## Environmental Requirements" >> pdf/SRS/Requirements.md
-          echo "" >> pdf/SRS/Requirements.md
+          echo "## Environmental Requirements" >> pdfs/SRS/Requirements.md
+          echo "" >> pdfs/SRS/Requirements.md
 
-          echo "## Functional Requirements" >> pdf/SRS/Requirements.md
-          echo "" >> pdf/SRS/Requirements.md
+          echo "## Functional Requirements" >> pdfs/SRS/Requirements.md
+          echo "" >> pdfs/SRS/Requirements.md
 
-          echo "## Nonfunctional Requirements" >> pdf/SRS/Requirements.md
-          echo "" >> pdf/SRS/Requirements.md
+          echo "## Nonfunctional Requirements" >> pdfs/SRS/Requirements.md
+          echo "" >> pdfs/SRS/Requirements.md
 
-          echo "## Safety Requirements" >> pdf/SRS/Requirements.md
-          echo "" >> pdf/SRS/Requirements.md
+          echo "## Safety Requirements" >> pdfs/SRS/Requirements.md
+          echo "" >> pdfs/SRS/Requirements.md
 
-          echo "# Contents" >> pdf/SRS/Requirements.md
+          echo "# Contents" >> pdfs/SRS/Requirements.md
 
       - name: Convert Contents
         run: |
-          pandoc pdf/SRS/SectionS2.text -f latex -t markdown -o pdf/SRS/Requirements.md
+          pandoc pdfs/SRS/SectionS2.text -f latex -t markdown -o pdfs/SRS/Requirements.md
 
       - name: Commit and push markdown file
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add pdf/SRS/Requirements.md
+          git add pdfs/SRS/Requirements.md
 
           git diff --staged --quiet || git commit -m "Updating Online SRS Requirements"
 
