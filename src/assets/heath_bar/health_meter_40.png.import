@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b7kkrgobf74n7"
-path="res://.godot/imported/health meter-38.png-aa972d972ba3df71ada26c9df702f0c1.ctex"
+uid="uid://caov832b6mdip"
+path="res://.godot/imported/health_meter_40.png-0097b3f332995acb5a0d13cef1025519.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/heath_bar/health meter-38.png"
-dest_files=["res://.godot/imported/health meter-38.png-aa972d972ba3df71ada26c9df702f0c1.ctex"]
+source_file="res://assets/heath_bar/health_meter_40.png"
+dest_files=["res://.godot/imported/health_meter_40.png-0097b3f332995acb5a0d13cef1025519.ctex"]
 
 [params]
 

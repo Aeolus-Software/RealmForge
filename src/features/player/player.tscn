@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://bd3pephgu6lpy"]
 
 [ext_resource type="Script" uid="uid://nrreu1wwn0gq" path="res://features/player/player.gd" id="1_b18il"]
-[ext_resource type="PackedScene" uid="uid://3gqj3e6ojukh" path="res://features/health/PlayerHealth.tscn" id="2_v2m5o"]
+[ext_resource type="PackedScene" uid="uid://3gqj3e6ojukh" path="res://features/health/player_health.tscn" id="2_v2m5o"]
+
 
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pg3lg"]

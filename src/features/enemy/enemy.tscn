@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://bs6puou7eh1py"]
 
 [ext_resource type="Script" uid="uid://widxevxjpsnm" path="res://features/enemy/enemy.gd" id="1_rl5tq"]
-[ext_resource type="PackedScene" uid="uid://bs0xsfha6otf5" path="res://features/health/EnemyHealth.tscn" id="1_rq5hy"]
+[ext_resource type="PackedScene" uid="uid://bs0xsfha6otf5" path="res://features/health/enemy_health.tscn" id="1_rq5hy"]
+
 
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_r6bhq"]
