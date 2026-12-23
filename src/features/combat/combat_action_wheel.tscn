@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b21tpj4t3o2bt"]
 
 [ext_resource type="Script" uid="uid://cmwy8m6ntpqpa" path="res://features/combat/combat_action_wheel.gd" id="1_ahbb7"]
-[ext_resource type="Texture2D" uid="uid://c0f0rk2laku6i" path="res://assets/combat_ui_2/sword_fight_svgrepo-com.svg" id="2_iw2p4"]
+[ext_resource type="Texture2D" uid="uid://c0f0rk2laku6i" path="res://assets/combat_ui_2/sword_fight_svgrepo_com.svg" id="2_iw2p4"]
 [ext_resource type="Texture2D" uid="uid://dfubs0tpf4obk" path="res://assets/combat_ui_2/lightning_svgrepo_com.svg" id="3_8kmkf"]
 [ext_resource type="Texture2D" uid="uid://c54gtiwnfvm6v" path="res://assets/combat_ui_2/heal_svgrepo_com.svg" id="4_vofty"]
 [ext_resource type="Texture2D" uid="uid://bixggt88wpwjf" path="res://assets/combat_ui_2/shield_svgrepo_com.svg" id="5_0dba0"]
