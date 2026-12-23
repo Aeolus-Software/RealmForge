@@ -1,6 +1,7 @@
-name: Godot Naming Convention
+name: Godot Linting
 
 on:
+  pull_request: 
   workflow_dispatch:
 
 jobs:

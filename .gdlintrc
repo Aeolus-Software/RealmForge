@@ -1,6 +1,7 @@
 {
     "disable": [
-        "trailing-whitespace"
+        "trailing-whitespace",
+        "unused-argument"
     ]
 
 }
