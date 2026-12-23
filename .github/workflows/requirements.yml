@@ -43,7 +43,7 @@ jobs:
 
       - name: Convert Contents
         run: |
-          pandoc pdfs/SRS/SectionS2.text -f latex -t markdown -o pdfs/SRS/Requirements.md
+          pandoc docs/SRS/SectionS2.text -f latex -t markdown -o pdfs/SRS/Requirements.md
 
       - name: Commit and push markdown file
         run: |
