@@ -1,0 +1,6 @@
+{
+    "disable": [
+        "trailing-whitespace"
+    ]
+
+}
