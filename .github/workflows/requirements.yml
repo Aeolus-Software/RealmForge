@@ -1,9 +1,10 @@
-name: Generate SRS Markdown
+name: Generate SRS Markdown Creation
 
 on:
   push:
     branches:
       - cicd-doc-updating-349
+  workflow_dispatch:
 
 jobs:
   generate:
