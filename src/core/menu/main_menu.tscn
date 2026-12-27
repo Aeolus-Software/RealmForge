@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://syyqwegawrc7" path="res://core/menu/main_menu.gd" id="1_ak3i1"]
 
-
 [sub_resource type="Theme" id="Theme_g2ltg"]
 
 [node name="MainMenu" type="CanvasLayer" unique_id=505825357]
@@ -46,7 +45,6 @@ offset_bottom = 1000.0
 theme_override_constants/separation = 16
 
 [node name="Play" type="Button" parent="Control/VBoxContainer" unique_id=353314123]
-visible = false
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 45
@@ -59,6 +57,7 @@ theme_override_font_sizes/font_size = 45
 text = "Configuration Menu"
 
 [node name="Combat" type="Button" parent="Control/VBoxContainer" unique_id=253939626]
+visible = false
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 45

@@ -1,9 +1,8 @@
-[gd_scene format=3 uid="uid://konhlrfa1yhw"]
+[gd_scene format=3 uid="uid://brg3emjtdkirh"]
 
-[ext_resource type="Script" uid="uid://460cna71fmo0" path="res://features/configuration/configure_script.gd" id="1_ffr7g"]
-[ext_resource type="Script" uid="uid://uw4xob2ct6x5" path="res://features/configuration/combat_ui_button_config.gd" id="2_20i8a"]
-[ext_resource type="Script" uid="uid://cja2efhvbcc4h" path="res://features/configuration/player_starting_health_config.gd" id="2_oo6kw"]
-
+[ext_resource type="Script" uid="uid://460cna71fmo0" path="res://core/configuration/configure_script.gd" id="1_ffr7g"]
+[ext_resource type="Script" uid="uid://uw4xob2ct6x5" path="res://core/configuration/combat_ui_button_config.gd" id="2_20i8a"]
+[ext_resource type="Script" uid="uid://cja2efhvbcc4h" path="res://core/configuration/player_starting_health_config.gd" id="2_oo6kw"]
 
 [sub_resource type="ButtonGroup" id="ButtonGroup_m3ewx"]
 resource_name = "CombatUIButtonGroup"

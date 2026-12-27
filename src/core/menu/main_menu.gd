@@ -13,12 +13,12 @@ func _process(delta: float) -> void:
 func _on_combat_button_up() -> void:
 	print("Combat button pressed")
 	# This could be changed to hide and show
-	get_tree().change_scene_to_packed(load("res://combat_feature/combat_encounter.tscn"))
+	get_tree().change_scene_to_packed(load("res://features/combat/combat.tscn")) # PLEASE REPLACE
 
 func _on_configure_button_up() -> void:
 	# This could be changed to hide and show
 	print("Configure button pressed")
-	get_tree().change_scene_to_packed(load("res://configure_feature/configure_screen.tscn"))
+	get_tree().change_scene_to_packed(load("res://core/configuration/configure.tscn")) # PLEASE REPLACE
 
 func _on_play_button_up():
 	print("Start Game Button pressed")
