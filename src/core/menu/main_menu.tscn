@@ -38,10 +38,10 @@ offset_bottom = 975.0
 
 [node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=2141862352]
 layout_mode = 0
-offset_left = 610.0
-offset_top = 700.0
-offset_right = 1310.0
-offset_bottom = 1000.0
+offset_left = 810.0
+offset_top = 733.0
+offset_right = 1101.0
+offset_bottom = 919.0
 theme_override_constants/separation = 16
 
 [node name="Play" type="Button" parent="Control/VBoxContainer" unique_id=353314123]
@@ -51,6 +51,7 @@ theme_override_font_sizes/font_size = 45
 text = "Start Game"
 
 [node name="Configure" type="Button" parent="Control/VBoxContainer" unique_id=1246867911]
+visible = false
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 45
