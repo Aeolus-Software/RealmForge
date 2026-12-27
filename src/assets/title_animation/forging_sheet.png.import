@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://daaj3vj2s58k8"
-path="res://.godot/imported/Forging-Sheet.png-f73d6302c49e39d7d8634abaf3a7a00d.ctex"
+path="res://.godot/imported/forging_sheet.png-c13cadf37349a828980a6aeb797ec290.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/title_animation/Forging-Sheet.png"
-dest_files=["res://.godot/imported/Forging-Sheet.png-f73d6302c49e39d7d8634abaf3a7a00d.ctex"]
+source_file="res://assets/title_animation/forging_sheet.png"
+dest_files=["res://.godot/imported/forging_sheet.png-c13cadf37349a828980a6aeb797ec290.ctex"]
 
 [params]
 
