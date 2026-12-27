@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://konhlrfa1yhw"]
 
 [ext_resource type="Script" uid="uid://460cna71fmo0" path="res://core/configuration/configure_script.gd" id="1_ffr7g"]
+[ext_resource type="Theme" uid="uid://2v48p14f4dg5" path="res://assets/default_margins.tres" id="2_1p1wt"]
 [ext_resource type="Script" uid="uid://uw4xob2ct6x5" path="res://core/configuration/combat_ui_button_config.gd" id="2_20i8a"]
 [ext_resource type="Script" uid="uid://cja2efhvbcc4h" path="res://core/configuration/player_starting_health_config.gd" id="2_oo6kw"]
 
@@ -25,10 +26,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_left = 100
-theme_override_constants/margin_top = 50
-theme_override_constants/margin_right = 100
-theme_override_constants/margin_bottom = 50
+theme = ExtResource("2_1p1wt")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=633167337]
 layout_mode = 2
@@ -130,3 +128,4 @@ text = "Begin Game"
 [connection signal="toggled" from="MarginContainer/VBoxContainer/Options/CombatUIConfigContainer/CombatUIConfigButtons/CombatUIOption1" to="MarginContainer/VBoxContainer/Options/CombatUIConfigContainer" method="_on_combat_ui_option_1_toggled"]
 [connection signal="toggled" from="MarginContainer/VBoxContainer/Options/CombatUIConfigContainer/CombatUIConfigButtons/CombatUIOption2" to="MarginContainer/VBoxContainer/Options/CombatUIConfigContainer" method="_on_combat_ui_option_2_toggled"]
 [connection signal="button_up" from="MarginContainer/VBoxContainer/ReturnBeginMenu/ReturnButton" to="." method="return_to_debug"]
+[connection signal="button_up" from="MarginContainer/VBoxContainer/ReturnBeginMenu/BeginGame" to="." method="_on_begin_game"]
