@@ -288,3 +288,4 @@ __pycache__/
 ## GODOT  PROJECT FILES
 .godot/
 /android/
+.vscode
