@@ -1,7 +1,5 @@
 extends Control
 
-signal direction(got_to: String)
-
 const LOCATION_SCENE = "res://features/map/location.tscn"
 const CENTRAL_SCENE = "res://features/central_hub/central_hub.tscn"
 
@@ -26,8 +24,6 @@ var rng = RandomNumberGenerator.new()
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	print("On Ready World Map")
-	direction.connect(travel_to)
-
 	var choices = find_child("Choices", true)
 	# choices.add_theme_font_size_override("cust", 50)
 
@@ -37,11 +33,12 @@ func _ready() -> void:
 	for l in range(location_count):
 		var button = Button.new()
 		button.text = "Choice" + str(l)
+		if l % 2 == 0:
+			button.button_up.connect(travel_to.bind("1"))
+		else: 
+			button.button_up.connect(travel_to.bind("2"))
 		choices.add_child(button)
 	
-	for choice in choices.get_children():
-		choice.button_up.connect(_on_button_up.bind(choice.text))
-
 	var count = EncounterState.get_encounter_count()
 	var encounter_label = find_child("EncounterCount", true)
 	encounter_label.text = str(count) 
@@ -56,19 +53,16 @@ func _ready() -> void:
 		map_interface.add_child(central_button)
 		EncounterState.reset_encounter()
 
-func _on_button_up(dir: String) -> void:
-	direction.emit(dir)
-
 
 func travel_to(direction: String) -> void:
 	EncounterState.add_encounter()
 	match direction:
-		"Left":
-			print("Going Left")
-		"Middle":
-			print("Going Mid")
-		"Right":
-			print("Going Right")
+		"1":
+			EncounterState.update_location(1)
+			get_tree().change_scene_to_file(LOCATION_SCENE)
+		"2":
+			EncounterState.update_location(2)
+			get_tree().change_scene_to_file(LOCATION_SCENE)
 		"Central_Hub":
 			get_tree().change_scene_to_file(CENTRAL_SCENE)
 		_:
