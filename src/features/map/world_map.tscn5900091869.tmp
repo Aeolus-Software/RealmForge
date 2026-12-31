@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://b7mxne4wlehm4"]
+
+[ext_resource type="Script" uid="uid://dchnsk25cacv" path="res://features/map/world_map.gd" id="1_8ijon"]
+[ext_resource type="Theme" uid="uid://bxnnni2c4l78w" path="res://gui/theme/custom/default_text_size.tres" id="2_6mnf7"]
+[ext_resource type="Texture2D" uid="uid://pn17sivxoxv6" path="res://assets/background_reference.jpg" id="2_t6cy2"]
+[ext_resource type="Texture2D" uid="uid://7ldlajmk7shm" path="res://assets/player_reference.png" id="4_4mh7i"]
+
+[node name="WorldMap" type="Control" unique_id=2054155048]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8ijon")
+end_count = 10
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=763940328]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.9206717, 1.0240939)
+texture = ExtResource("2_t6cy2")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=633541034]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.60591227, 0.32642663, 0.52554166, 1)
+
+[node name="WorldMapInterface" type="VBoxContainer" parent="." unique_id=1898114248]
+visible = false
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -497.0
+offset_right = 497.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="Label" parent="WorldMapInterface" unique_id=1745233652]
+visible = false
+layout_mode = 2
+theme = ExtResource("2_6mnf7")
+text = "World Map"
+
+[node name="EncounterCount" type="Label" parent="WorldMapInterface" unique_id=309647507]
+visible = false
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="WorldMapInterface" unique_id=32977716]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Choices" type="HBoxContainer" parent="WorldMapInterface" unique_id=1911507869]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 100
+
+[node name="Paths" type="Node2D" parent="." unique_id=2022100056]
+
+[node name="Path1To2" type="Line2D" parent="Paths" unique_id=255945366]
+
+[node name="Path2To3" type="Line2D" parent="Paths" unique_id=1901705149]
+
+[node name="Path2To4" type="Line2D" parent="Paths" unique_id=21427985]
+
+[node name="Levels" type="Node2D" parent="." unique_id=614330862]
+
+[node name="Level1" type="Marker2D" parent="Levels" unique_id=967875141]
+position = Vector2(914, 824)
+gizmo_extents = 64.5
+
+[node name="Level2" type="Marker2D" parent="Levels" unique_id=1375792224]
+position = Vector2(632, 537)
+gizmo_extents = 64.5
+
+[node name="Level3" type="Marker2D" parent="Levels" unique_id=606493653]
+position = Vector2(1017, 559)
+gizmo_extents = 64.5
+
+[node name="Level4" type="Marker2D" parent="Levels" unique_id=1058332573]
+position = Vector2(853, 233)
+gizmo_extents = 64.5
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2042317594]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("4_4mh7i")

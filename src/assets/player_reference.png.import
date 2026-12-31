@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://daaj3vj2s58k8"
-path="res://.godot/imported/forging_sheet.png-c13cadf37349a828980a6aeb797ec290.ctex"
+uid="uid://7ldlajmk7shm"
+path="res://.godot/imported/player_reference.png-98d70434c2ed14bd5c4e1ab8418c93de.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/title_animation/forging_sheet.png"
-dest_files=["res://.godot/imported/forging_sheet.png-c13cadf37349a828980a6aeb797ec290.ctex"]
+source_file="res://assets/player_reference.png"
+dest_files=["res://.godot/imported/player_reference.png-98d70434c2ed14bd5c4e1ab8418c93de.ctex"]
 
 [params]
 

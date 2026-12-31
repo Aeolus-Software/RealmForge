@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dmdi5shrm4iuc"]
 
 [ext_resource type="Theme" uid="uid://bxnnni2c4l78w" path="res://gui/theme/custom/default_text_size.tres" id="1_cop1q"]
-[ext_resource type="Script" uid="uid://dpc0cdobeqsop" path="res://features/map/location.gd" id="1_ii8m2"]
+[ext_resource type="Script" uid="uid://dpc0cdobeqsop" path="res://features/map/locations/location.gd" id="1_ii8m2"]
 [ext_resource type="Texture2D" uid="uid://ct05u00juqbqv" path="res://assets/Plains.png" id="2_fexy7"]
 
 [node name="Location" type="Control" unique_id=234739145]
