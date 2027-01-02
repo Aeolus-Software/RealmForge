@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="LocationData" format=3 uid="uid://dc0xvxgf6g42e"]
+
+[ext_resource type="Script" uid="uid://dfur7s26vpr1j" path="res://database/location_resource.gd" id="1_2ojud"]
+[ext_resource type="Texture2D" uid="uid://ct05u00juqbqv" path="res://assets/Plains.png" id="1_hjavc"]
+
+[resource]
+script = ExtResource("1_2ojud")
+title = "Lost Woods"
+description = "You get lost in the Lost Woods."
+background = ExtResource("1_hjavc")
+metadata/_custom_type_script = "uid://dfur7s26vpr1j"

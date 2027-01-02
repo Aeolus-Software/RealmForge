@@ -1,0 +1,147 @@
+[gd_scene format=3 uid="uid://b7mxne4wlehm4"]
+
+[ext_resource type="Script" uid="uid://dchnsk25cacv" path="res://features/map/world_map.gd" id="1_8ijon"]
+[ext_resource type="Theme" uid="uid://bxnnni2c4l78w" path="res://gui/theme/custom/default_text_size.tres" id="2_6mnf7"]
+[ext_resource type="Texture2D" uid="uid://pn17sivxoxv6" path="res://assets/background_reference.jpg" id="2_t6cy2"]
+[ext_resource type="Texture2D" uid="uid://7ldlajmk7shm" path="res://assets/player_reference.png" id="4_4mh7i"]
+
+[node name="WorldMap" type="Control" unique_id=2054155048]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8ijon")
+end_count = 10
+max_drag_distance = 2000.0
+
+[node name="BackgroundRef" type="TextureRect" parent="." unique_id=763940328]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.9206717, 1.0240939)
+texture = ExtResource("2_t6cy2")
+
+[node name="BackgroundBlank" type="ColorRect" parent="." unique_id=633541034]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -14040.0
+offset_top = -9460.0
+offset_right = 14040.0
+offset_bottom = 9460.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.60591227, 0.32642663, 0.52554166, 1)
+
+[node name="WorldMapInterface" type="VBoxContainer" parent="." unique_id=1898114248]
+visible = false
+layout_mode = 1
+offset_right = 994.0
+offset_bottom = 140.0
+
+[node name="Title" type="Label" parent="WorldMapInterface" unique_id=1745233652]
+layout_mode = 2
+theme = ExtResource("2_6mnf7")
+text = "World Map"
+
+[node name="EncounterCount" type="Label" parent="WorldMapInterface" unique_id=309647507]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="WorldMapInterface" unique_id=32977716]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Choices" type="HBoxContainer" parent="WorldMapInterface" unique_id=1911507869]
+layout_mode = 2
+theme_override_constants/separation = 100
+
+[node name="Info" type="VBoxContainer" parent="." unique_id=842638408]
+layout_mode = 1
+offset_right = 1234.0
+offset_bottom = 140.0
+
+[node name="TitleTab" type="HBoxContainer" parent="Info" unique_id=636288914]
+layout_mode = 2
+theme = ExtResource("2_6mnf7")
+
+[node name="Title" type="Label" parent="Info/TitleTab" unique_id=912468001]
+layout_mode = 2
+text = "World Map: "
+
+[node name="LocationName" type="Label" parent="Info/TitleTab" unique_id=2033373847]
+layout_mode = 2
+text = "Location_Info"
+
+[node name="LocationDescription" type="Label" parent="Info" unique_id=426523355]
+layout_mode = 2
+
+[node name="Paths" type="Node2D" parent="." unique_id=2022100056]
+
+[node name="Path2To4" type="Line2D" parent="Paths" unique_id=1802092886]
+
+[node name="Path1To2" type="Line2D" parent="Paths" unique_id=35531162]
+
+[node name="Path2To3" type="Line2D" parent="Paths" unique_id=1167442373]
+
+[node name="Path0To1" type="Line2D" parent="Paths" unique_id=1760207140]
+
+[node name="Levels" type="Node2D" parent="." unique_id=614330862]
+
+[node name="Level0" type="Marker2D" parent="Levels" unique_id=1652112798]
+position = Vector2(241, 614)
+
+[node name="ColorRect" type="ColorRect" parent="Levels/Level0" unique_id=1827469109]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Level3" type="Marker2D" parent="Levels" unique_id=1532307720]
+position = Vector2(1622, 280)
+
+[node name="ColorRect" type="ColorRect" parent="Levels/Level3" unique_id=731162237]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.0045364476, 0.004536448, 0.0045364476, 1)
+
+[node name="Level2" type="Marker2D" parent="Levels" unique_id=866606893]
+position = Vector2(983, 547)
+
+[node name="ColorRect" type="ColorRect" parent="Levels/Level2" unique_id=1280647498]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Level1" type="Marker2D" parent="Levels" unique_id=407276980]
+position = Vector2(557, 577)
+
+[node name="ColorRect" type="ColorRect" parent="Levels/Level1" unique_id=759207481]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Level4" type="Marker2D" parent="Levels" unique_id=1422398602]
+position = Vector2(1250, 827)
+
+[node name="ColorRect" type="ColorRect" parent="Levels/Level4" unique_id=1938930939]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Player" type="Sprite2D" parent="." unique_id=2042317594]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("4_4mh7i")
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=111837828]
+scale = Vector2(4, 4)
+limit_left = -10000
+limit_top = -10000
+limit_right = 10000
+limit_bottom = 10000
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0

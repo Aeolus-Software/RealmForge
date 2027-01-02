@@ -17,6 +17,8 @@ config/features=PackedStringArray("4.7", "Forward Plus")
 [autoload]
 
 VariationConfigs="*uid://3c8b8oex0p3o"
+EncounterState="*uid://cvvyqyv3138cp"
+SceneTransition="*uid://cdc4ku2raeod2"
 
 [display]
 

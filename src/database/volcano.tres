@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="LocationData" format=3 uid="uid://bryiujcimrcly"]
+
+[ext_resource type="Texture2D" uid="uid://c3io0bqys0e8f" path="res://assets/Blackrock.png" id="1_f4dhx"]
+[ext_resource type="Script" uid="uid://dfur7s26vpr1j" path="res://database/location_resource.gd" id="1_ta2rk"]
+
+[resource]
+script = ExtResource("1_ta2rk")
+title = "Mordor"
+description = "The fiery lands of Mordor is like nothing you have ever seen. One does not simply walk into Mordor."
+background = ExtResource("1_f4dhx")
+metadata/_custom_type_script = "uid://dfur7s26vpr1j"

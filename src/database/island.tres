@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="LocationData" format=3 uid="uid://bdxoomxa60iee"]
+
+[ext_resource type="Texture2D" uid="uid://cvtaxuqejwlgy" path="res://assets/beach.png" id="1_d7e2c"]
+[ext_resource type="Script" uid="uid://dfur7s26vpr1j" path="res://database/location_resource.gd" id="1_uf6cy"]
+
+[resource]
+script = ExtResource("1_uf6cy")
+title = "Tropical Island"
+description = "The nice beaches of this island is exotic and stuff."
+background = ExtResource("1_d7e2c")
+metadata/_custom_type_script = "uid://dfur7s26vpr1j"

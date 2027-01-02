@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://bejq35bim3id0"]
+
+[ext_resource type="Script" uid="uid://dmvjvvvhgp1a7" path="res://features/map/map_variants/map_creation.gd" id="1_sr63e"]
+[ext_resource type="PackedScene" uid="uid://djdmy77udq61t" path="res://features/map/map_variants/LevelMarker.tscn" id="2_c0eak"]
+
+[node name="EasyMap" type="Node2D" unique_id=1160635278]
+script = ExtResource("1_sr63e")
+
+[node name="Background" type="ColorRect" parent="." unique_id=293135236]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -14040.0
+offset_top = -9460.0
+offset_right = 14040.0
+offset_bottom = 9460.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.35801813, 0.5753554, 0.47489965, 1)
+
+[node name="Paths" type="Node2D" parent="." unique_id=1273882865]
+
+[node name="Levels" type="Node2D" parent="." unique_id=1185803089]
+
+[node name="LevelMarker4" parent="Levels" unique_id=1874613628 instance=ExtResource("2_c0eak")]
+position = Vector2(1856, 667)
+right = 5
+up = 2
+down = 3
+
+[node name="LevelMarker3" parent="Levels" unique_id=981383780 instance=ExtResource("2_c0eak")]
+position = Vector2(1289, 1009)
+right = 4
+left = 1
+
+[node name="LevelMarker1" parent="Levels" unique_id=1961552635 instance=ExtResource("2_c0eak")]
+position = Vector2(760, 733)
+left = 0
+up = 2
+down = 3
+
+[node name="LevelMarker0" parent="Levels" unique_id=1704257113 instance=ExtResource("2_c0eak")]
+position = Vector2(287, 730)
+right = 1
+
+[node name="LevelMarker2" parent="Levels" unique_id=1338242427 instance=ExtResource("2_c0eak")]
+position = Vector2(1251, 360)
+right = 4
+left = 1
+
+[node name="LevelMarker5" parent="Levels" unique_id=1565574102 instance=ExtResource("2_c0eak")]
+position = Vector2(2241, 676)
+left = 4

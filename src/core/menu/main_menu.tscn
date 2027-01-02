@@ -1,8 +1,7 @@
 [gd_scene format=3 uid="uid://kf3jslpg77uu"]
 
 [ext_resource type="Script" uid="uid://syyqwegawrc7" path="res://core/menu/main_menu.gd" id="1_ak3i1"]
-
-[sub_resource type="Theme" id="Theme_g2ltg"]
+[ext_resource type="Theme" uid="uid://bxnnni2c4l78w" path="res://gui/theme/custom/default_text_size.tres" id="2_6v48y"]
 
 [node name="MainMenu" type="CanvasLayer" unique_id=505825357]
 script = ExtResource("1_ak3i1")
@@ -38,21 +37,24 @@ offset_bottom = 975.0
 
 [node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=2141862352]
 layout_mode = 0
-offset_left = 610.0
-offset_top = 700.0
-offset_right = 1310.0
-offset_bottom = 1000.0
+offset_left = 810.0
+offset_top = 733.0
+offset_right = 1101.0
+offset_bottom = 919.0
 theme_override_constants/separation = 16
 
 [node name="Play" type="Button" parent="Control/VBoxContainer" unique_id=353314123]
 layout_mode = 2
 size_flags_horizontal = 4
+theme = ExtResource("2_6v48y")
 theme_override_font_sizes/font_size = 45
 text = "Start Game"
 
 [node name="Configure" type="Button" parent="Control/VBoxContainer" unique_id=1246867911]
+visible = false
 layout_mode = 2
 size_flags_horizontal = 4
+theme = ExtResource("2_6v48y")
 theme_override_font_sizes/font_size = 45
 text = "Configuration Menu"
 
@@ -60,13 +62,14 @@ text = "Configuration Menu"
 visible = false
 layout_mode = 2
 size_flags_horizontal = 4
+theme = ExtResource("2_6v48y")
 theme_override_font_sizes/font_size = 45
 text = "Combat Screen"
 
 [node name="Exit" type="Button" parent="Control/VBoxContainer" unique_id=1342966374]
 layout_mode = 2
 size_flags_horizontal = 4
-theme = SubResource("Theme_g2ltg")
+theme = ExtResource("2_6v48y")
 theme_override_font_sizes/font_size = 45
 text = "Exit Game"
 

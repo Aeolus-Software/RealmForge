@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="LocationData" format=3 uid="uid://comc1nfknrii3"]
+
+[ext_resource type="Script" uid="uid://dfur7s26vpr1j" path="res://database/location_resource.gd" id="1_02ct0"]
+[ext_resource type="Texture2D" uid="uid://doq2busoir3e6" path="res://assets/snow.png" id="1_2tvis"]
+
+[resource]
+script = ExtResource("1_02ct0")
+title = "Iceland"
+description = "Very icy place."
+background = ExtResource("1_2tvis")
+metadata/_custom_type_script = "uid://dfur7s26vpr1j"
