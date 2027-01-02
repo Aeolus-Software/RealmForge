@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://cdc4ku2raeod2"]
 
-[ext_resource type="Script" uid="uid://bimtx6lsd4813" path="res://gui/scene_transition.gd" id="1_3f1u7"]
+[ext_resource type="Script" uid="uid://bimtx6lsd4813" path="res://gui/scene_transition.gd" id="1_agxl4"]
 
 [node name="SceneTransition" type="CanvasLayer" unique_id=94686547]
 layer = 100
-script = ExtResource("1_3f1u7")
+script = ExtResource("1_agxl4")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1801065648]
 modulate = Color(1, 1, 1, 0.003921569)

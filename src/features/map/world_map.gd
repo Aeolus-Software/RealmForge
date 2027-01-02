@@ -17,7 +17,8 @@ const LOCATION_SCENE = "res://features/map/locations/location.tscn"
 const CENTRAL_SCENE = "res://features/central_hub/central_hub.tscn"
 
 @export var end_count = 20
-
+@export var max_drag_distance: float = 400.0
+@export var return_speed: float = 5.0
 
 # MUST FIND A WAY TO DISCONNECT THE CONNECTIONS
 var connections: Dictionary = {
@@ -34,6 +35,10 @@ var is_moving: bool = false
 var current_num_encounters = 0
 var rng = RandomNumberGenerator.new()
 
+var dragging: bool = false
+var drag_speed: float = 1.0
+
+
 @onready var player: Sprite2D = $Player
 @onready var levels: Dictionary = {
 	0: $Levels/Level0,
@@ -44,6 +49,7 @@ var rng = RandomNumberGenerator.new()
 }
 @onready var info_label = $Info/TitleTab/LocationName
 @onready var descript_label = $Info/LocationDescription
+@onready var camera = $Player/Camera2D
 
 
 # Called when the node enters the scene tree for the first time.
@@ -80,6 +86,10 @@ func _ready() -> void:
 
 	current_level = EncounterState.get_current_level()
 	player.global_position = levels[current_level].global_position
+	camera.offset = Vector2.ZERO
+	camera.reset_smoothing()
+	camera.force_update_scroll()
+
 	var line0 = find_child("Path0To1", true)
 	line0.add_point(levels[0].global_position)
 	line0.add_point(levels[1].global_position)
@@ -94,6 +104,18 @@ func _ready() -> void:
 	line3.add_point(levels[4].global_position)
 
 	show_location_info()
+
+
+func _input(event: InputEvent) -> void:
+	if event is InputEventMouseButton:
+		if event.button_index == MOUSE_BUTTON_LEFT:
+			dragging = event.pressed
+	
+	elif event is InputEventMouseMotion and dragging:
+		camera.offset -= event.relative / camera.zoom
+
+		# Prevent dragging too far from the player
+		camera.offset = camera.offset.limit_length(max_drag_distance)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if is_moving:
@@ -117,6 +139,10 @@ func _unhandled_input(event: InputEvent) -> void:
 		EncounterState.update_location(current_level)
 		travel_to("location")
 		# level_selected.emit(current_level)
+
+func _process(delta: float) -> void:
+	if not dragging:
+		camera.offset = camera.offset.lerp(Vector2.ZERO, return_speed * delta)
 
 func move_player(direction: String) -> void:
 	var available_paths: Dictionary = connections[current_level]
